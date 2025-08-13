@@ -1,0 +1,67 @@
+/* Reset CSS Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Garante que padding e border sejam incluídos na largura/altura total */
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    line-height: 1.5;
+    font-family: Arial, sans-serif; /* Exemplo: defina uma fonte base */
+    -webkit-font-smoothing: antialiased; /* Suavização de fonte para WebKit */
+    -moz-osx-font-smoothing: grayscale; /* Suavização de fonte para Mozilla */
+}
+
+/* Remover estilos de lista padrão */
+ul, ol {
+    list-style: none;
+}
+
+/* Remover sublinhado de links e definir cor padrão */
+a {
+    text-decoration: none;
+    color: inherit; /* Faz com que os links herdem a cor do texto pai */
+}
+
+/* Redefinir estilos de tabela */
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* Remover borda padrão de imagens dentro de links */
+img {
+    max-width: 100%;
+    display: block; /* Remove o espaço extra abaixo da imagem */
+    border-style: none;
+}
+
+/* Reset para elementos de formulário */
+button, input, select, textarea {
+    background-color: transparent;
+    border: 0;
+    padding: 0;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+    color: inherit;
+    -webkit-appearance: none; /* Para remover estilos padrão de navegadores WebKit */
+    -moz-appearance: none; /* Para remover estilos padrão de navegadores Mozilla */
+    appearance: none;
+}
+
+/* Reset para elementos de citação */
+blockquote, q {
+    quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+    content: '';
+    content: none;
+}
